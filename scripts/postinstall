@@ -1,0 +1,35 @@
+#!/bin/sh
+# Creates (or updates) the Xprinter_58 print queue. Runs as root, either from
+# install.sh or as the .pkg postinstall step.
+# Set XPRINTER_URI to skip USB detection.
+set -eu
+
+QUEUE=Xprinter_58
+PPD="/Library/Printers/PPDs/Contents/Resources/Xprinter 58.gz"
+
+URI=${XPRINTER_URI:-$(lpinfo -v 2>/dev/null |
+  awk '$2 ~ /^usb:\/\/Printer-58\// { print $2; exit }')}
+
+if [ -z "$URI" ]; then
+  echo "Driver installed, but no Printer-58 was found on USB."
+  echo "Plug the printer in and run this installer again, or add it in"
+  echo "System Settings > Printers & Scanners choosing the 'Xprinter 58' driver."
+  exit 0
+fi
+
+# Reuse queues that already point at this printer (for example one added in
+# System Settings) instead of creating a duplicate.
+EXISTING=$(lpstat -v 2>/dev/null |
+  awk '$4 ~ /^usb:\/\/Printer-58\// { sub(/:$/, "", $3); print $3 }')
+
+if [ -n "$EXISTING" ]; then
+  for NAME in $EXISTING; do
+    lpadmin -p "$NAME" -P "$PPD"
+    echo "Updated driver for print queue $NAME"
+  done
+  exit 0
+fi
+
+lpadmin -p "$QUEUE" -E -v "$URI" -P "$PPD" -D "Xprinter 58" \
+  -o printer-is-shared=false
+echo "Print queue $QUEUE is ready on $URI"

@@ -1,0 +1,193 @@
+*PPD-Adobe: "4.3"
+*%
+*% Xprinter / POS-58 thermal receipt printer (384 dots, 203 dpi) for macOS.
+*% Printable width is 48 mm. The 48 mm page sizes print at actual size; the
+*% 58 mm and 80 mm page sizes are shrunk by the filter to fit the 48 mm head.
+*%
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "XP58.PPD"
+*Manufacturer: "Xprinter"
+*Product: "(Xprinter 58)"
+*1284DeviceID: "MFG:Printer-58;MDL:USB Printing Support;CLS:PRINTER;"
+*ModelName: "Xprinter 58"
+*ShortNickName: "Xprinter 58"
+*NickName: "Xprinter 58 (ESC/POS raster)"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 2.3
+*cupsModelNumber: 58
+*cupsManualCopies: True
+*cupsFilter: "application/vnd.cups-raster 0 /Library/Printers/Xprinter/Filters/rastertoxp58"
+
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: X48mmY210mm
+*PageSize X48mmY100mm/48mm actual size x 100mm: "<</PageSize[136 283]/ImagingBBox null>>setpagedevice"
+*PageSize X48mmY210mm/48mm actual size x 210mm: "<</PageSize[136 595]/ImagingBBox null>>setpagedevice"
+*PageSize X48mmY297mm/48mm actual size x 297mm: "<</PageSize[136 842]/ImagingBBox null>>setpagedevice"
+*PageSize X48mmY3276mm/48mm actual size x 3276mm: "<</PageSize[136 9286]/ImagingBBox null>>setpagedevice"
+*PageSize X58mmY100mm/58mm page shrunk to fit x 100mm: "<</PageSize[164 283]/ImagingBBox null>>setpagedevice"
+*PageSize X58mmY210mm/58mm page shrunk to fit x 210mm: "<</PageSize[164 595]/ImagingBBox null>>setpagedevice"
+*PageSize X58mmY297mm/58mm page shrunk to fit x 297mm: "<</PageSize[164 842]/ImagingBBox null>>setpagedevice"
+*PageSize X58mmY3276mm/58mm page shrunk to fit x 3276mm: "<</PageSize[164 9286]/ImagingBBox null>>setpagedevice"
+*PageSize X80mmY100mm/80mm page shrunk to fit x 100mm: "<</PageSize[227 283]/ImagingBBox null>>setpagedevice"
+*PageSize X80mmY210mm/80mm page shrunk to fit x 210mm: "<</PageSize[227 595]/ImagingBBox null>>setpagedevice"
+*PageSize X80mmY297mm/80mm page shrunk to fit x 297mm: "<</PageSize[227 842]/ImagingBBox null>>setpagedevice"
+*PageSize X80mmY3276mm/80mm page shrunk to fit x 3276mm: "<</PageSize[227 9286]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: X48mmY210mm
+*PageRegion X48mmY100mm/48mm actual size x 100mm: "<</PageSize[136 283]/ImagingBBox null>>setpagedevice"
+*PageRegion X48mmY210mm/48mm actual size x 210mm: "<</PageSize[136 595]/ImagingBBox null>>setpagedevice"
+*PageRegion X48mmY297mm/48mm actual size x 297mm: "<</PageSize[136 842]/ImagingBBox null>>setpagedevice"
+*PageRegion X48mmY3276mm/48mm actual size x 3276mm: "<</PageSize[136 9286]/ImagingBBox null>>setpagedevice"
+*PageRegion X58mmY100mm/58mm page shrunk to fit x 100mm: "<</PageSize[164 283]/ImagingBBox null>>setpagedevice"
+*PageRegion X58mmY210mm/58mm page shrunk to fit x 210mm: "<</PageSize[164 595]/ImagingBBox null>>setpagedevice"
+*PageRegion X58mmY297mm/58mm page shrunk to fit x 297mm: "<</PageSize[164 842]/ImagingBBox null>>setpagedevice"
+*PageRegion X58mmY3276mm/58mm page shrunk to fit x 3276mm: "<</PageSize[164 9286]/ImagingBBox null>>setpagedevice"
+*PageRegion X80mmY100mm/80mm page shrunk to fit x 100mm: "<</PageSize[227 283]/ImagingBBox null>>setpagedevice"
+*PageRegion X80mmY210mm/80mm page shrunk to fit x 210mm: "<</PageSize[227 595]/ImagingBBox null>>setpagedevice"
+*PageRegion X80mmY297mm/80mm page shrunk to fit x 297mm: "<</PageSize[227 842]/ImagingBBox null>>setpagedevice"
+*PageRegion X80mmY3276mm/80mm page shrunk to fit x 3276mm: "<</PageSize[227 9286]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: X48mmY210mm
+*ImageableArea X48mmY100mm/48mm actual size x 100mm: "0 0 136 283"
+*ImageableArea X48mmY210mm/48mm actual size x 210mm: "0 0 136 595"
+*ImageableArea X48mmY297mm/48mm actual size x 297mm: "0 0 136 842"
+*ImageableArea X48mmY3276mm/48mm actual size x 3276mm: "0 0 136 9286"
+*ImageableArea X58mmY100mm/58mm page shrunk to fit x 100mm: "0 0 164 283"
+*ImageableArea X58mmY210mm/58mm page shrunk to fit x 210mm: "0 0 164 595"
+*ImageableArea X58mmY297mm/58mm page shrunk to fit x 297mm: "0 0 164 842"
+*ImageableArea X58mmY3276mm/58mm page shrunk to fit x 3276mm: "0 0 164 9286"
+*ImageableArea X80mmY100mm/80mm page shrunk to fit x 100mm: "0 0 227 283"
+*ImageableArea X80mmY210mm/80mm page shrunk to fit x 210mm: "0 0 227 595"
+*ImageableArea X80mmY297mm/80mm page shrunk to fit x 297mm: "0 0 227 842"
+*ImageableArea X80mmY3276mm/80mm page shrunk to fit x 3276mm: "0 0 227 9286"
+
+*DefaultPaperDimension: X48mmY210mm
+*PaperDimension X48mmY100mm/48mm actual size x 100mm: "136 283"
+*PaperDimension X48mmY210mm/48mm actual size x 210mm: "136 595"
+*PaperDimension X48mmY297mm/48mm actual size x 297mm: "136 842"
+*PaperDimension X48mmY3276mm/48mm actual size x 3276mm: "136 9286"
+*PaperDimension X58mmY100mm/58mm page shrunk to fit x 100mm: "164 283"
+*PaperDimension X58mmY210mm/58mm page shrunk to fit x 210mm: "164 595"
+*PaperDimension X58mmY297mm/58mm page shrunk to fit x 297mm: "164 842"
+*PaperDimension X58mmY3276mm/58mm page shrunk to fit x 3276mm: "164 9286"
+*PaperDimension X80mmY100mm/80mm page shrunk to fit x 100mm: "227 283"
+*PaperDimension X80mmY210mm/80mm page shrunk to fit x 210mm: "227 595"
+*PaperDimension X80mmY297mm/80mm page shrunk to fit x 297mm: "227 842"
+*PaperDimension X80mmY3276mm/80mm page shrunk to fit x 3276mm: "227 9286"
+
+*MaxMediaWidth: "227"
+*MaxMediaHeight: "9286"
+*HWMargins: 0 0 0 0
+*VariablePaperSize: True
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 72 227
+*ParamCustomPageSize Height: 2 points 72 9286
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 20 AnySetup *Resolution
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenUI *ColorModel/Color Mode: PickOne
+*OrderDependency: 20 AnySetup *ColorModel
+*DefaultColorModel: Gray
+*ColorModel Gray/Black and White: "<</cupsColorSpace 0/cupsColorOrder 0/cupsBitsPerColor 8>>setpagedevice"
+*CloseUI: *ColorModel
+
+*OpenGroup: PrintQuality/Print Quality
+
+*OpenUI *Dithering/Dithering: PickOne
+*DefaultDithering: Diffusion
+*Dithering Diffusion/Error diffusion (photos and logos): ""
+*Dithering Threshold/Threshold (crisp text): ""
+*CloseUI: *Dithering
+
+*OpenUI *Darkness/Darkness: PickOne
+*DefaultDarkness: Normal
+*Darkness Light/Light: ""
+*Darkness Normal/Normal: ""
+*Darkness Dark/Dark: ""
+*CloseUI: *Darkness
+
+*CloseGroup: PrintQuality
+
+*OpenGroup: PaperHandling/Paper Handling
+
+*OpenUI *BlankSpace/Blank space at end of page: PickOne
+*DefaultBlankSpace: Trim
+*BlankSpace Trim/Do not print: ""
+*BlankSpace Keep/Print: ""
+*CloseUI: *BlankSpace
+
+*OpenUI *FeedDist/Feed after print: PickOne
+*DefaultFeedDist: Feed12mm
+*FeedDist Feed0mm/None: ""
+*FeedDist Feed3mm/3 mm: ""
+*FeedDist Feed6mm/6 mm: ""
+*FeedDist Feed9mm/9 mm: ""
+*FeedDist Feed12mm/12 mm: ""
+*FeedDist Feed15mm/15 mm: ""
+*FeedDist Feed18mm/18 mm: ""
+*FeedDist Feed21mm/21 mm: ""
+*FeedDist Feed24mm/24 mm: ""
+*FeedDist Feed30mm/30 mm: ""
+*FeedDist Feed36mm/36 mm: ""
+*FeedDist Feed45mm/45 mm: ""
+*CloseUI: *FeedDist
+
+*OpenUI *Cutting/Cutting: PickOne
+*DefaultCutting: None
+*Cutting None/No cutting: ""
+*Cutting EndOfPage/Cut at the end of page: ""
+*Cutting EndOfDocument/Cut at the end of document: ""
+*CloseUI: *Cutting
+
+*CloseGroup: PaperHandling
+
+*OpenGroup: DeviceSettings/Device Settings
+
+*OpenUI *CashDrawer/Cash Drawer: PickOne
+*DefaultCashDrawer: None
+*CashDrawer None/Do not open: ""
+*CashDrawer Drawer1Before/Drawer 1 before printing: ""
+*CashDrawer Drawer2Before/Drawer 2 before printing: ""
+*CashDrawer Drawer12Before/Drawers 1 and 2 before printing: ""
+*CashDrawer Drawer1After/Drawer 1 after printing: ""
+*CashDrawer Drawer2After/Drawer 2 after printing: ""
+*CashDrawer Drawer12After/Drawers 1 and 2 after printing: ""
+*CloseUI: *CashDrawer
+
+*OpenUI *Beeper/Beeper: PickOne
+*DefaultBeeper: None
+*Beeper None/No beep: ""
+*Beeper BeforeDocument/Beep before document: ""
+*Beeper AfterDocument/Beep after document: ""
+*Beeper BeforePage/Beep before every page: ""
+*Beeper AfterPage/Beep after every page: ""
+*CloseUI: *Beeper
+
+*CloseGroup: DeviceSettings
+
+*DefaultFont: Courier
+*Font Courier: Standard "(1.05)" Standard ROM
+
+*% End of Xprinter 58 PPD
